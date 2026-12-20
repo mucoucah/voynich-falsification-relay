@@ -1,0 +1,9 @@
+file <local duet workdir>/data/ZL3b-n.txt sha256 bf5b6d4ac1e3a51b1847a9c388318d609020441ccd56984c901c32b09beccafc bytes 411671
+page headers (folio sides/panels): 227 | distinct folio numbers fNNN: 102 | other pages: ['fRos']
+loci (transcribed lines + labels): 5385 | paragraph-text loci (code P*): 0
+words: 39012 | vocabulary: 8292
+loci containing uncertain readings [..] or ?: 805
+words by Currier $L: {'A': 11619, '?': 3334, 'B': 24059}
+words by Davis hand $H: {'3': 11767, '4': 3625, '@': 461, '2': 11166, '5': 929, '1': 11064}
+words by illustration $I: {'A': 883, 'B': 6386, 'T': 2362, 'C': 2254, 'S': 11643, 'Z': 1314, 'P': 2589, 'H': 11581}
+top words: [('daiin', 847), ('ol', 561), ('chedy', 506), ('aiin', 505), ('shedy', 435), ('ar', 402), ('chol', 396), ('or', 390), ('s', 353), ('chey', 352)]
