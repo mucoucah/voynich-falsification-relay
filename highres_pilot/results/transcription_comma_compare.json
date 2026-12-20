@@ -1,0 +1,170 @@
+{
+ "f1r": {
+  "comma_sites": 12,
+  "it_dot": 5,
+  "it_joined": 3,
+  "it_other": 4,
+  "examples": [
+   [
+    4,
+    ":r],rol",
+    ""
+   ],
+   [
+    4,
+    "iar,dai",
+    ""
+   ],
+   [
+    18,
+    "dar,ain",
+    ""
+   ],
+   [
+    22,
+    ".ro,dar",
+    ""
+   ]
+  ]
+ },
+ "f1v": {
+  "comma_sites": 11,
+  "it_dot": 5,
+  "it_joined": 1,
+  "it_other": 5,
+  "examples": [
+   [
+    1,
+    "->o,l,t",
+    ""
+   ],
+   [
+    1,
+    "o,l,tch",
+    ""
+   ],
+   [
+    3,
+    "da,ckh",
+    ""
+   ],
+   [
+    6,
+    "tho,l,s",
+    ""
+   ]
+  ]
+ },
+ "f56v": {
+  "comma_sites": 13,
+  "it_dot": 6,
+  "it_joined": 3,
+  "it_other": 4,
+  "examples": [
+   [
+    10,
+    "tor,y,d",
+    ""
+   ],
+   [
+    10,
+    "r,y,dy",
+    ""
+   ],
+   [
+    16,
+    "s,o,k",
+    ""
+   ],
+   [
+    16,
+    "s,o,kch",
+    ""
+   ]
+  ]
+ },
+ "f75r": {
+  "comma_sites": 28,
+  "it_dot": 17,
+  "it_joined": 7,
+  "it_other": 4,
+  "examples": [
+   [
+    1,
+    "hyk,che",
+    ""
+   ],
+   [
+    12,
+    ".dy,ols",
+    ""
+   ],
+   [
+    14,
+    ".al,kei",
+    ""
+   ],
+   [
+    26,
+    "dar,ajy",
+    ""
+   ]
+  ]
+ },
+ "f75v": {
+  "comma_sites": 27,
+  "it_dot": 17,
+  "it_joined": 6,
+  "it_other": 4,
+  "examples": [
+   [
+    57,
+    "qek,y,t",
+    ""
+   ],
+   [
+    57,
+    "k,y,ted",
+    ""
+   ],
+   [
+    58,
+    "s,alc",
+    ""
+   ],
+   [
+    66,
+    "chy,ly",
+    ""
+   ]
+  ]
+ },
+ "f103r": {
+  "comma_sites": 33,
+  "it_dot": 22,
+  "it_joined": 5,
+  "it_other": 6,
+  "examples": [
+   [
+    10,
+    "sor,ain",
+    ""
+   ],
+   [
+    40,
+    "yol,aii",
+    ""
+   ],
+   [
+    41,
+    "eeo,s,s",
+    ""
+   ],
+   [
+    41,
+    "o,s,she",
+    ""
+   ]
+  ]
+ }
+}

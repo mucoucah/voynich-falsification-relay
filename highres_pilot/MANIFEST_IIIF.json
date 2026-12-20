@@ -1,0 +1,92 @@
+{
+ "source": "Yale University Library, Beinecke Rare Book and Manuscript Library, MS 408 (Voynich manuscript)",
+ "manifest_url": "https://collections.library.yale.edu/manifests/2002046",
+ "rights_note": "The scan images are provided by Yale University Library and are not redistributed in this repository. Use download_sample.sh to fetch them and check the SHA-256 values below.",
+ "downloaded": "20 December 2026 (CT), native full resolution full/full/0/default.jpg",
+ "images": [
+  {
+   "folio": "f1r",
+   "currier_hand_section": "A / hand 1 / Herbal",
+   "iiif_image_id": "1006076",
+   "info_json_url": "https://collections.library.yale.edu/iiif/2/1006076/info.json",
+   "full_image_url": "https://collections.library.yale.edu/iiif/2/1006076/full/full/0/default.jpg",
+   "width": 2972,
+   "height": 3766,
+   "mode": "RGB",
+   "info_json_width": 2972,
+   "info_json_height": 3766,
+   "bytes": 2309265,
+   "sha256": "d02e73e9d81daa461d39beda0340b2acccadcd9db898605fc00b4f126e3e60bf"
+  },
+  {
+   "folio": "f1v",
+   "currier_hand_section": "A / hand 1 / Herbal (verso of f1r)",
+   "iiif_image_id": "1006077",
+   "info_json_url": "https://collections.library.yale.edu/iiif/2/1006077/info.json",
+   "full_image_url": "https://collections.library.yale.edu/iiif/2/1006077/full/full/0/default.jpg",
+   "width": 2804,
+   "height": 3797,
+   "mode": "RGB",
+   "info_json_width": 2804,
+   "info_json_height": 3797,
+   "bytes": 2343486,
+   "sha256": "43065eacad8a743816eb2b7d9acd8cf882a9bb498f1cea84602d12fede99f77d"
+  },
+  {
+   "folio": "f56v",
+   "currier_hand_section": "A / hand 1 / Herbal",
+   "iiif_image_id": "1006185",
+   "info_json_url": "https://collections.library.yale.edu/iiif/2/1006185/info.json",
+   "full_image_url": "https://collections.library.yale.edu/iiif/2/1006185/full/full/0/default.jpg",
+   "width": 2979,
+   "height": 3769,
+   "mode": "RGB",
+   "info_json_width": 2979,
+   "info_json_height": 3769,
+   "bytes": 2431108,
+   "sha256": "d92ba733bf53dc49e8d81df2d1873d5f36c52f98cf67292ea43e66a844a61cc9"
+  },
+  {
+   "folio": "f75r",
+   "currier_hand_section": "B / hand 2 / Balneological",
+   "iiif_image_id": "1006208",
+   "info_json_url": "https://collections.library.yale.edu/iiif/2/1006208/info.json",
+   "full_image_url": "https://collections.library.yale.edu/iiif/2/1006208/full/full/0/default.jpg",
+   "width": 2852,
+   "height": 3759,
+   "mode": "RGB",
+   "info_json_width": 2852,
+   "info_json_height": 3759,
+   "bytes": 2481871,
+   "sha256": "6fd33917722a97ef0c93f905885963332645c1a1c81f60f03a165b12007a7fc3"
+  },
+  {
+   "folio": "f75v",
+   "currier_hand_section": "B / hand 2 / Balneological (verso of f75r)",
+   "iiif_image_id": "1006209",
+   "info_json_url": "https://collections.library.yale.edu/iiif/2/1006209/info.json",
+   "full_image_url": "https://collections.library.yale.edu/iiif/2/1006209/full/full/0/default.jpg",
+   "width": 2868,
+   "height": 3735,
+   "mode": "RGB",
+   "info_json_width": 2868,
+   "info_json_height": 3735,
+   "bytes": 2379752,
+   "sha256": "654edf15a65d1a2bb0d7bb4995f8f6fba1625d5eed847c9b6969d1c44e385a23"
+  },
+  {
+   "folio": "f103r",
+   "currier_hand_section": "B / hand 3 / Recipes",
+   "iiif_image_id": "1006254",
+   "info_json_url": "https://collections.library.yale.edu/iiif/2/1006254/info.json",
+   "full_image_url": "https://collections.library.yale.edu/iiif/2/1006254/full/full/0/default.jpg",
+   "width": 2688,
+   "height": 3805,
+   "mode": "RGB",
+   "info_json_width": 2688,
+   "info_json_height": 3805,
+   "bytes": 2339024,
+   "sha256": "28a65644ebf9a16dc41c073e6535117d924765fae6af474dbd1e3fe2b167beda"
+  }
+ ]
+}

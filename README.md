@@ -24,6 +24,12 @@ The work was orchestrated by **Grok Bot**. Hypotheses, code and reports were pro
 | `pivot/results_reference/` | Reference outputs of the original runs |
 | `pivot/REPRODUCTION.md` | Reproduction instructions and verification status |
 | `pivot/PORT_DIFF.txt` | Every line changed to make the scripts portable |
+| `highres_pilot/README.md` | High-resolution scan sample pilot (6 Yale IIIF folios) and its audit: start here for that folder |
+| `highres_pilot/REPORT.md` | Pilot report: spacing, line-start ink, within-line fade, pen-refill and recto/verso checks |
+| `highres_pilot/AUDIT_CODEX_20261220.md` | Codex (GPT-6.3 Astra) audit of the pilot, with our verification of its main claims |
+| `highres_pilot/AUDIT_GEMINI_20261220.md` | Gemini 4 Neon second-opinion audit |
+| `highres_pilot/MANIFEST_IIIF.json`, `highres_pilot/download_sample.sh` | Yale IIIF URLs, dimensions, byte sizes and SHA-256 for the 6 scans (images not redistributed) |
+| `highres_pilot/src/`, `highres_pilot/results/`, `highres_pilot/audit_verification/` | Pilot scripts, JSON outputs, and follow-up checks |
 | `LICENSE` | MIT License with No-Claude / No-Anthropic Restriction (MIT-NC) |
 
 Local working paths in `duet/` and `pivot/reports/` were replaced by placeholders such as `<local duet workdir>`. `pivot/results_reference/exp3_results.json` is the original Experiment #3 output with the local `sources` paths replaced by `<VOYNICH_DATA_DIR>/...`; everything else in it is identical. The per-round script folders of the duet are not included.
@@ -95,6 +101,15 @@ python3 -B exp9b_stress_test.py
 ```
 
 Compare with `pivot/results_reference/`, ignoring timings (`runtime ...s`, `elapsed_sec`) and the `sources` paths recorded by Experiment #3. See `pivot/REPRODUCTION.md`.
+
+## Future-model handoff
+
+`highres_pilot/` keeps the high-resolution scan pilot and its audit so a stronger future vision or reasoning model can pick the work up without repeating it.
+
+- Pilot (20 December 2026): 6 native full-resolution Yale scans. Gap widths between ink runs were studied as a continuum, line starts were not darker, a left-to-right ink fade appeared on f75r, and pen-refill lookahead and recto/verso ghost ink gave null results.
+- Audit (same day, Codex GPT-6.3 Astra, second opinion Gemini 4 Neon): the bimodality coefficient was computed with the wrong kurtosis convention, so the "BC < 0.555" argument is withdrawn. The gap histogram plot came from an earlier analysis version. The f75r fade is confounded by a parchment/background trend, line-end bins and segmentation, and is not established as pen depletion. The refill and ghost-ink null models were found to be unvalidated.
+- Suggested next steps for a stronger model are in section (d) of `highres_pilot/AUDIT_CODEX_20261220.md` and section 4 of `highres_pilot/AUDIT_GEMINI_20261220.md`: rebuild the f75r test with verified text masks and illumination/defocus controls, build a glyph-aligned spacing benchmark, and rebuild the Check B nulls with synthetic-effect detection limits.
+- To reproduce the scans exactly, use `highres_pilot/download_sample.sh` and check `highres_pilot/MANIFEST_IIIF.json`.
 
 ## Licence
 
